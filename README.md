@@ -39,7 +39,7 @@ O projeto consiste em um sistema CRUD (Create, Read, Update e Delete) para cadas
 ## 📂 Estrutura do Projeto
 
 ```text
-CRUD_Livros/
+crud-livros-node-mysql/
 │
 ├── backend/
 │   ├── src/
@@ -95,7 +95,7 @@ Requisitos: [Bun](https://bun.sh) e MySQL instalados.
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/inglid-sandeski/DW.CRUD_Livros.git
+git clone https://github.com/inglid-sandeski/crud-livros-node-mysql.git
 ```
 
 ### 2. Criar o banco de dados
@@ -105,7 +105,7 @@ Execute o script SQL da seção anterior.
 ### 3. Acessar a pasta do backend e instalar as dependências
 
 ```bash
-cd DW.CRUD_Livros/backend
+cd crud-livros-node-mysql/backend
 bun install
 ```
 
@@ -234,6 +234,5 @@ Este projeto foi desenvolvido como atividade prática da disciplina de Desenvolv
 
 ## 👩‍💻 Autora
 
-**Inglid Pablina de Almeida Sandeski**
-
-Curso de Sistemas de Informação – UNEMAT
+**Inglid Pablina de Almeida Sandeski**, estudante de Sistemas de Informação na UNEMAT.
+[Portfólio](https://inglid-sandeski.github.io) · [LinkedIn](https://www.linkedin.com/in/inglid-sandeski-1077861ba/) · [GitHub](https://github.com/inglid-sandeski)
